@@ -1,0 +1,150 @@
+{
+  "owner_name_aliases": [
+    "Owner Name",
+    "Owner",
+    "Property Owner",
+    "Mailing Name",
+    "Owner Full Name",
+    "Primary Owner",
+    "Owner 1 Full Name",
+    "Borrower Name",
+    "Homeowner Name"
+  ],
+  "mail_address_aliases": [
+    "Mail Address",
+    "Mailing Address",
+    "Owner Address",
+    "Mailing Street",
+    "Mail Street Address",
+    "Owner Mailing Address",
+    "Correspondence Address"
+  ],
+  "property_address_aliases": [
+    "Property Address",
+    "Situs Address",
+    "Site Address",
+    "Physical Address",
+    "Property Street",
+    "Location Address",
+    "Street Address",
+    "Address"
+  ],
+  "city_aliases": [
+    "City",
+    "Property City",
+    "Situs City",
+    "Mail City",
+    "City Name"
+  ],
+  "state_aliases": [
+    "State",
+    "Property State",
+    "Situs State",
+    "Mail State",
+    "State Code",
+    "ST"
+  ],
+  "zip_aliases": [
+    "ZIP",
+    "Zip",
+    "ZIP Code",
+    "Postal Code",
+    "Property ZIP",
+    "Situs ZIP",
+    "Mail ZIP",
+    "ZipCode",
+    "Zip Code"
+  ],
+  "value_aliases": [
+    "EstValue",
+    "AVM",
+    "Estimated Value",
+    "Assessed Value",
+    "Est. Value $",
+    "Value",
+    "Property Value",
+    "Market Value",
+    "Current Value",
+    "Total Value",
+    "Appraised Value",
+    "Assessment Value",
+    "Est Value",
+    "Estimated Property Value"
+  ],
+  "loan_balance_aliases": [
+    "TotalLoanBal",
+    "Total Loan Balance",
+    "Loan Balance",
+    "1st + 2nd Lien Balance",
+    "Total Loan Amt",
+    "Mortgage Balance",
+    "Outstanding Balance",
+    "Current Loan Balance",
+    "Loan Amount",
+    "Total Mortgage",
+    "Combined Loan Balance"
+  ],
+  "loan_date_aliases": [
+    "LastLoanDate",
+    "Last Loan Date",
+    "Last Refi Date",
+    "Last Mortgage Recording Date",
+    "Recording Date",
+    "Loan Date",
+    "Mortgage Date",
+    "Last Refinance Date",
+    "Most Recent Loan Date",
+    "Latest Loan Date",
+    "Loan 1 Date",
+    "First Loan Date"
+  ],
+  "apn_aliases": [
+    "APN",
+    "Parcel Number",
+    "Parcel ID",
+    "Tax ID",
+    "Property ID",
+    "Assessor Parcel Number",
+    "Parcel #"
+  ],
+  "county_aliases": [
+    "County",
+    "County Name",
+    "Property County"
+  ],
+  "owner_type_aliases": [
+    "Owner Type",
+    "Ownership Type",
+    "Vesting Code"
+  ],
+  "bedrooms_aliases": [
+    "Bedrooms",
+    "Beds",
+    "# Bedrooms",
+    "Bedroom Count"
+  ],
+  "bathrooms_aliases": [
+    "Bathrooms",
+    "Baths",
+    "# Bathrooms",
+    "Bathroom Count"
+  ],
+  "sqft_aliases": [
+    "Square Feet",
+    "Living Area",
+    "Sq Ft",
+    "Building Square Feet",
+    "Total Living Area"
+  ],
+  "year_built_aliases": [
+    "Year Built",
+    "Construction Year",
+    "Built Year"
+  ],
+  "lot_size_aliases": [
+    "Lot Size",
+    "Lot Sq Ft",
+    "Land Area"
+  ],
+  "notes": "Comprehensive vendor header mapping for CoreLogic, ATTOM, PropertyRadar, Bankrate, and other data providers. Maps vendor-specific headers to standardized APS schema."
+}
